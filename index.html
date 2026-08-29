@@ -1,0 +1,2037 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <!-- SEO标准Meta-->
+    <title>上海财税网主页_精选软件下载|高效工具分享平台</title>
+    <meta name="description" content="上海财税网主页专注提供安全可靠的软件下载服务，涵盖系统工具、办公效率、影音娱乐等海量资源。所有软件均经人工检测无捆绑无插件，实时更新至最新版本。访问上海财税网主页，即刻获取高效便捷的软件解决方案，畅享极速下载体验，更有独家软件教程与使用技巧助你轻松玩转每一款工具。">
+    <meta name="keywords" content="上海财税网主页,软件下载,免费软件,系统工具,办公软件,绿色软件,软件推荐">
+    <style>
+        /* ===== 全局CSS变量 ===== */
+        :root {
+            --primary: #6C5CE7;
+            --primary-light: #a29bfe;
+            --primary-dark: #5A47D1;
+            --accent: #FF6B6B;
+            --accent-light: #ff9a9e;
+            --bg: #0d1117;
+            --bg-card: rgba(255, 255, 255, 0.06);
+            --bg-card-hover: rgba(255, 255, 255, 0.12);
+            --border: rgba(255, 255, 255, 0.1);
+            --text-main: #e6edf3;
+            --text-sub: #9aa7b8;
+            --text-bright: #ffffff;
+            --radius-card: 24px;
+            --radius-adv: 70px;
+            --radius-full: 999px;
+            --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.35);
+            --shadow-hover: 0 16px 40px rgba(0, 0, 0, 0.45);
+            --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --container: 1200px;
+            --font-main: 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+        }
+        /* ===== 重置与基础 ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--font-main);
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            background: var(--bg);
+            color: var(--text-main);
+            line-height: 1.9;
+            overflow-x: hidden;
+            animation: pageFadeIn 0.8s ease-out;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        ul,
+        ol {
+            list-style: none;
+        }
+        @keyframes pageFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes floatGlow {
+            0%,
+            100% {
+                transform: scale(1) translateY(0);
+                opacity: 0.5;
+            }
+            50% {
+                transform: scale(1.08) translateY(-15px);
+                opacity: 0.7;
+            }
+        }
+        @keyframes ringRotate {
+            from {
+                stroke-dashoffset: 220;
+            }
+            to {
+                stroke-dashoffset: 60;
+            }
+        }
+        /* ===== 工具类 ===== */
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .section-padding {
+            padding: 100px 0;
+        }
+        .text-center {
+            text-align: center;
+        }
+        /* ===== 固定顶部导航栏 ===== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(13, 17, 23, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            height: 64px;
+            transition: box-shadow 0.3s ease;
+        }
+        .site-nav.scrolled {
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+        }
+        .nav-inner {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .nav-logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .nav-logo-icon svg {
+            width: 26px;
+            height: 26px;
+            fill: #fff;
+        }
+        .nav-logo-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bright);
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .nav-menu a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-sub);
+            transition: color 0.3s ease;
+            position: relative;
+            padding: 4px 2px;
+        }
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--text-bright);
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        .nav-toggle span {
+            display: block;
+            width: 22px;
+            height: 2px;
+            background: var(--text-main);
+            margin: 5px 0;
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+        /* ===== 阅读进度条 ===== */
+        .reading-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            z-index: 1100;
+            width: 0;
+            border-radius: 0 3px 3px 0;
+            transition: width 0.1s linear;
+        }
+        /* ===== 粒子背景 ===== */
+        #particles-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.5;
+        }
+        /* ===== Banner区域 ===== */
+        .banner-section {
+            position: relative;
+            min-height: 650px;
+            height: 65vh;
+            background: linear-gradient(160deg, #0d1117 0%, #181a2e 50%, #241b2e 100%);
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            overflow: hidden;
+        }
+        .banner-section::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            right: -10%;
+            width: 550px;
+            height: 550px;
+            background: radial-gradient(circle, rgba(108, 92, 231, 0.25) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: floatGlow 8s ease-in-out infinite;
+            z-index: 0;
+        }
+        .banner-section::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 107, 107, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: floatGlow 12s ease-in-out infinite;
+            z-index: 0;
+        }
+        .banner-container {
+            max-width: var(--container);
+            margin: 0 auto;
+            width: 100%;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        .banner-left {
+            flex: 1;
+            animation: slideUpFadeIn 0.8s ease-out;
+        }
+        @keyframes slideUpFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #0d1117;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+        }
+        .banner-tag .arrow {
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        .banner-tag:hover .arrow {
+            transform: translateX(4px);
+        }
+        .banner-title {
+            font-size: clamp(32px, 4.5vw, 52px);
+            font-weight: 800;
+            color: var(--text-bright);
+            line-height: 1.15;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+        }
+        .banner-title .accent-text {
+            background: linear-gradient(120deg, var(--primary-light), var(--accent-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .banner-desc {
+            font-size: 16px;
+            color: var(--text-sub);
+            line-height: 1.9;
+            margin-bottom: 25px;
+            max-width: 480px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #d5d8e3;
+        }
+        .banner-btns {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(108, 92, 231, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(108, 92, 231, 0.5);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        /* Banner 右栏显示器 */
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            animation: slideUpFadeIn 0.9s ease-out 0.2s both;
+        }
+        .monitor-window {
+            width: 540px;
+            max-width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            background: rgba(13, 17, 23, 0.9);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+            transform: perspective(1200px) rotateY(-5deg) rotateX(3deg);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+        .monitor-window:hover {
+            transform: perspective(1200px) rotateY(0) rotateX(0) scale(1.02);
+            box-shadow: 0 35px 80px rgba(0, 0, 0, 0.7);
+        }
+        .monitor-topbar {
+            height: 40px;
+            background: rgba(255, 255, 255, 0.04);
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            gap: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        .monitor-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ff5f57;
+        }
+        .monitor-dot.yellow {
+            background: #febc2e;
+        }
+        .monitor-dot.green {
+            background: #28c840;
+        }
+        .monitor-dot:not(:first-child) {
+            margin-left: 4px;
+        }
+        .monitor-address {
+            margin-left: auto;
+            font-size: 12px;
+            color: var(--text-sub);
+            background: rgba(255, 255, 255, 0.06);
+            padding: 4px 14px;
+            border-radius: 20px;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 24px;
+            gap: 20px;
+            align-items: center;
+            min-height: 280px;
+        }
+        .monitor-left {
+            flex: 0 0 30%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .monitor-app-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px rgba(108, 92, 231, 0.4);
+        }
+        .monitor-app-icon svg {
+            width: 34px;
+            height: 34px;
+            fill: white;
+        }
+        .monitor-app-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .monitor-app-ver {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor-right {
+            flex: 0 0 28%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .monitor-stat {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 10px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .monitor-stat-label {
+            font-size: 11px;
+            color: var(--text-sub);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .monitor-stat-value {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bright);
+        }
+        .monitor-stat-value .unit {
+            font-size: 12px;
+            font-weight: 400;
+            color: var(--text-sub);
+            margin-left: 2px;
+        }
+        /* 环形仪表盘 */
+        .ring-chart {
+            width: 130px;
+            height: 130px;
+            position: relative;
+        }
+        .ring-chart svg {
+            width: 130px;
+            height: 130px;
+            transform: rotate(-90deg);
+        }
+        .ring-bg-circle {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.08);
+            stroke-width: 10;
+        }
+        .ring-fg-circle {
+            fill: none;
+            stroke: url(#gradientStroke);
+            stroke-width: 10;
+            stroke-linecap: round;
+            stroke-dasharray: 264;
+            stroke-dashoffset: 200;
+            animation: ringFill 2s ease-out forwards;
+        }
+        @keyframes ringFill {
+            from {
+                stroke-dashoffset: 260;
+            }
+            to {
+                stroke-dashoffset: 60;
+            }
+        }
+        .ring-center {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .ring-center-value {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text-bright);
+            line-height: 1.2;
+        }
+        .ring-center-label {
+            font-size: 11px;
+            color: var(--text-sub);
+        }
+        /* ===== 核心优势模块 ===== */
+        .adv-section {
+            position: relative;
+            background: linear-gradient(180deg, #0d1117 0%, #151826 100%);
+            overflow: hidden;
+        }
+        .adv-section::before {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 50%;
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(108, 92, 231, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .adv-section .container {
+            position: relative;
+            z-index: 2;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+        .section-header h2 {
+            font-size: clamp(28px, 3vw, 40px);
+            font-weight: 800;
+            color: var(--text-bright);
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .section-header p {
+            font-size: 16px;
+            color: var(--text-sub);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .adv-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-adv);
+            padding: 36px 28px;
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .adv-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .adv-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.18);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .adv-card:hover::before {
+            opacity: 1;
+        }
+        .adv-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 30px rgba(108, 92, 231, 0.3);
+        }
+        .adv-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: #fff;
+        }
+        .adv-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bright);
+            margin-bottom: 12px;
+        }
+        .adv-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.8;
+        }
+        /* ===== 精选视频模块 ===== */
+        .video-section {
+            background: #0d1117;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: var(--shadow-hover);
+        }
+        .video-thumbnail {
+            height: 190px;
+            background: linear-gradient(135deg, #2d3436, #636e72);
+            position: relative;
+            overflow: hidden;
+        }
+        .video-category {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(6px);
+            color: #fff;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 11px;
+            font-weight: 500;
+            z-index: 2;
+        }
+        .video-category i {
+            font-size: 13px;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 56px;
+            height: 56px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            z-index: 2;
+        }
+        .play-btn::after {
+            content: '';
+            border-left: 16px solid #0d1117;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            margin-left: 4px;
+            border-radius: 2px;
+        }
+        .video-card:hover .play-btn {
+            transform: translate(-50%, -50%) scale(1.15);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            z-index: 2;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-bright);
+            margin-bottom: 10px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            min-height: 42px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .video-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-sub);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        /* ===== 相关资讯模块 ===== */
+        .news-section {
+            background: #0d1117;
+            position: relative;
+        }
+        .news-section .divider {
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 4px;
+            margin: 0 auto 50px;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            min-height: 280px;
+            cursor: pointer;
+        }
+        .news-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-bright);
+            line-height: 1.4;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex-grow: 1;
+            margin-bottom: 15px;
+        }
+        .news-link {
+            font-size: 14px;
+            color: var(--text-sub);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+        }
+        .news-link:hover {
+            color: var(--primary-light);
+        }
+        /* ===== FAQ模块 ===== */
+        .faq-section {
+            background: linear-gradient(180deg, #0d1117 0%, #111422 100%);
+        }
+        .faq-list {
+            max-width: 850px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-card:hover {
+            border-color: rgba(255, 255, 255, 0.18);
+            box-shadow: var(--shadow-card);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 22px 24px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            font-size: 20px;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+        .faq-question-text {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-light);
+            transition: color 0.3s;
+        }
+        .faq-question .chevron {
+            font-size: 14px;
+            color: var(--text-sub);
+            transition: transform 0.4s ease;
+        }
+        .faq-card.active .faq-question .chevron {
+            transform: rotate(180deg);
+        }
+        .faq-card.active .faq-question-text {
+            color: var(--text-bright);
+        }
+        .faq-answer {
+            padding: 0 24px 20px;
+            display: none;
+            border-top: 1px solid var(--border);
+            padding-top: 16px;
+        }
+        .faq-answer-inner {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .faq-answer-inner p {
+            font-size: 15px;
+            color: var(--text-sub);
+            line-height: 1.8;
+            padding-left: 36px;
+            position: relative;
+        }
+        .faq-answer-inner p::before {
+            content: '•';
+            position: absolute;
+            left: 16px;
+            color: var(--accent);
+            font-weight: 700;
+        }
+        .faq-card.active .faq-answer {
+            display: block;
+        }
+        /* ===== 评论留言模块 ===== */
+        .comment-section {
+            background: #0d1117;
+        }
+        .comment-section .divider {
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 4px;
+            margin: 0 auto 50px;
+        }
+        .comment-wrapper {
+            max-width: var(--container);
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--radius-card);
+            padding: 40px;
+            display: flex;
+            gap: 40px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form-area {
+            flex: 0 0 360px;
+        }
+        .comment-form-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-card);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            border: 1px solid var(--border);
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px 18px;
+            color: var(--text-main);
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.06);
+        }
+        .comment-form-card textarea {
+            min-height: 140px;
+            resize: vertical;
+            line-height: 1.7;
+        }
+        .comment-form-card input::placeholder,
+        .comment-form-card textarea::placeholder {
+            color: #5a6a7a;
+        }
+        .comment-submit {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 20px rgba(108, 92, 231, 0.3);
+        }
+        .comment-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(108, 92, 231, 0.5);
+        }
+        .comment-submit i {
+            font-size: 14px;
+        }
+        .comment-list-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .comment-scroll-wrap {
+            flex: 1;
+            max-height: 620px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .comment-scroll-wrap::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-scroll-wrap::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+        }
+        .comment-scroll-wrap::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+        .comment-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+        .comment-card:hover {
+            border-color: rgba(255, 255, 255, 0.18);
+            background: var(--bg-card-hover);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .comment-avatar {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .comment-nickname {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .comment-tag-row {
+            margin-bottom: 12px;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-sub);
+        }
+        .comment-content {
+            font-size: 14px;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+        .comment-footer {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-top: 1px solid var(--border);
+            padding-top: 10px;
+        }
+        .comment-reply-btn {
+            font-size: 13px;
+            color: var(--text-sub);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.3s ease;
+            cursor: pointer;
+        }
+        .comment-reply-btn:hover {
+            color: var(--primary-light);
+        }
+        .comment-actions {
+            margin-left: auto;
+            display: flex;
+            gap: 15px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-actions span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        .comment-actions span:hover {
+            color: var(--accent);
+        }
+        .comment-more {
+            text-align: center;
+            font-size: 14px;
+            color: var(--text-sub);
+            padding: 20px 0 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .comment-more i {
+            font-size: 18px;
+            animation: bounceDown 2s ease infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(6px);
+            }
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            background: #090c10;
+            border-top: 1px solid var(--border);
+            padding: 40px 0;
+            text-align: center;
+        }
+        .footer-content p {
+            font-size: 14px;
+            color: var(--text-sub);
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 992px) {
+            .adv-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .banner-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 30px;
+                padding-top: 20px;
+            }
+            .banner-left {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .banner-desc {
+                text-align: center;
+            }
+            .banner-section {
+                height: auto;
+                min-height: 100vh;
+                padding: 100px 0 60px;
+            }
+            .monitor-window {
+                width: 90%;
+                max-width: 560px;
+            }
+            .comment-wrapper {
+                flex-direction: column;
+                padding: 24px;
+            }
+            .comment-form-area {
+                flex: 1;
+            }
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-inner {
+                padding: 0 16px;
+            }
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: rgba(13, 17, 23, 0.98);
+                flex-direction: column;
+                padding: 20px;
+                border-bottom: 1px solid var(--border);
+                gap: 15px;
+            }
+            .nav-menu.open {
+                display: flex;
+            }
+            .nav-toggle {
+                display: block;
+            }
+            .adv-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .faq-question-text {
+                font-size: 15px;
+            }
+            .comment-wrapper {
+                padding: 16px;
+            }
+            .comment-form-card {
+                padding: 20px;
+            }
+            .monitor-body {
+                flex-direction: column;
+                padding: 16px;
+                min-height: auto;
+            }
+            .monitor-right {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .monitor-stat {
+                min-width: 110px;
+            }
+            .banner-btns {
+                justify-content: center;
+            }
+            .section-padding {
+                padding: 60px 0;
+            }
+            .banner-section {
+                padding-top: 90px;
+            }
+        }
+        @media (max-width: 480px) {
+            .banner-title {
+                font-size: 28px;
+            }
+            .banner-desc {
+                font-size: 15px;
+            }
+            .video-thumbnail {
+                height: 170px;
+            }
+            .monitor-window {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 阅读进度条 -->
+    <div class="reading-progress" id="readingProgress"></div>
+    <!-- 粒子背景 -->
+    <canvas id="particles-canvas"></canvas>
+    <!-- ==================== 固定导航栏 ==================== -->
+    <nav class="site-nav" id="siteNav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="上海财税网主页首页">
+                <span class="nav-logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-14h2v6l4 2.4-1 1.73-5-3z"/></svg>
+                </span>
+                <span class="nav-logo-text">上海财税网主页</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#section-banner" class="active">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">留言反馈</a>
+            </div>
+        </div>
+    </nav>
+    <!-- ==================== 首屏Banner ==================== -->
+    <section class="banner-section" id="section-banner">
+        <div class="banner-container">
+            <div class="banner-left">
+                <div class="banner-tag">
+                    <span class="arrow">→</span>&nbsp;上海财税网主页全新升级
+                </div>
+                <h1 class="banner-title">
+                    海量软件一网打尽<br>
+                    <span class="accent-text">高速安全下载</span>
+                </h1>
+                <p class="banner-desc">
+                    上海财税网主页为您精选优质软件资源，每日更新，全部人工检测无捆绑，助力高效学习与办公。
+                </p>
+                <div class="banner-tags">
+                    <span>安全认证</span><span>极速下载</span><span>无捆绑</span><span>每日更新</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#" class="btn-primary">立即下载</a>
+                    <a href="#section-advantage" class="btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor-window">
+                    <div class="monitor-topbar">
+                        <span class="monitor-dot"></span>
+                        <span class="monitor-dot yellow"></span>
+                        <span class="monitor-dot green"></span>
+                        <span class="monitor-address">laosiji.soft.cn</span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="monitor-app-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-14h2v6l4 2.4-1 1.73-5-3z"/></svg>
+                            </div>
+                            <div class="monitor-app-name">上海财税网主页</div>
+                            <div class="monitor-app-ver">v9.9.8</div>
+                        </div>
+                        <div class="monitor-center">
+                            <div class="ring-chart">
+                                <svg viewBox="0 0 120 120">
+                                    <defs>
+                                        <linearGradient id="gradientStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#6C5CE7"/>
+                                            <stop offset="100%" stop-color="#FF6B6B"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <circle class="ring-bg-circle" cx="60" cy="60" r="44"/>
+                                    <circle class="ring-fg-circle" cx="60" cy="60" r="44" stroke-dasharray="264" stroke-dashoffset="200"/>
+                                </svg>
+                                <div class="ring-center">
+                                    <span class="ring-center-value">85%</span>
+                                    <span class="ring-center-label">好评率</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="monitor-stat"><span class="monitor-stat-label">今日更新</span><span class="monitor-stat-value">32<span class="unit">款</span></span></div>
+                            <div class="monitor-stat"><span class="monitor-stat-label">总收录</span><span class="monitor-stat-value">2368<span class="unit">款</span></span></div>
+                            <div class="monitor-stat"><span class="monitor-stat-label">安全检测</span><span class="monitor-stat-value">100<span class="unit">%</span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 核心优势模块 ==================== -->
+    <section class="adv-section section-padding" id="section-advantage">
+        <div class="container">
+            <div class="section-header">
+                <h2>核心优势</h2>
+                <p>我们专注打造安全、高效、便捷的软件下载体验，多重措施保障您的设备与数据安全。</p>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg></div>
+                    <h3 class="adv-title">安全可靠</h3>
+                    <p class="adv-desc">每款软件均经过人工检测，无病毒无捆绑，让您放心下载。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M13 3c-4.97 0-9 4.03-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42C8.27 19.99 10.51 21 13 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></svg></div>
+                    <h3 class="adv-title">极速下载</h3>
+                    <p class="adv-desc">多节点CDN加速，带宽满速传输，告别等待。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm4.3 6.3l-5.76 5.76-2.84-2.84-1.41 1.41 4.25 4.25 7.17-7.17-1.41-1.41z"/></svg></div>
+                    <h3 class="adv-title">无捆绑安装</h3>
+                    <p class="adv-desc">从源头拒绝流氓推广，纯净安装不干扰。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M12 6V2L1 15h9v6l11-13h-9z"/></svg></div>
+                    <h3 class="adv-title">每日更新</h3>
+                    <p class="adv-desc">最新版本第一时间同步上架，保持应用鲜活。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M11 18h2v-2h-2v2zm1-16C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-2.21 0-4 1.79-4 4h2c0-1.1.9-2 2-2s2 .9 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5 0-2.21-1.79-4-4-4z"/></svg></div>
+                    <h3 class="adv-title">人工客服</h3>
+                    <p class="adv-desc">7x16小时专业客服在线，解决问题不过夜。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon"><svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg></div>
+                    <h3 class="adv-title">云端同步</h3>
+                    <p class="adv-desc">多端数据实时同步，换机不愁资料迁移。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频模块 ==================== -->
+    <section class="video-section section-padding" id="section-video">
+        <div class="container">
+            <div class="section-header">
+                <h2>精选 <span style="color:var(--primary-light);">视频</span> 推荐</h2>
+                <p>官方团队制作的高质量视频内容，帮你快速掌握软件玩法与技巧。</p>
+            </div>
+            <div class="video-grid">
+                <!-- 视频卡片 1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#667eea,#764ba2);">
+                        <div class="video-category"><i class="fa-solid fa-fire"></i>&nbsp;新功能</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">05:32</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">上海财税网主页2026年重磅新功能介绍</h3>
+                        <p class="video-desc">全面解析新版本UI交互、下载引擎升级与会员体系，带你快速上手所有新特性。</p>
+                        <div class="video-meta"><span>▶ 1.2万次播放</span><span>👍 856 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">热门</span><span class="tag">新版</span><span class="tag">功能</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#f093fb,#f5576c);">
+                        <div class="video-category"><i class="fa-solid fa-bolt"></i>&nbsp;办公效率</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">08:15</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">高效办公软件合集-首选工具推荐</h3>
+                        <p class="video-desc">整合文档处理、PPT模板、PDF转换等办公必备工具，工作效率翻倍不是梦。</p>
+                        <div class="video-meta"><span>▶ 8634次播放</span><span>👍 612 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">办公</span><span class="tag">效率</span><span class="tag">合集</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">
+                        <div class="video-category"><i class="fa-solid fa-gear"></i>&nbsp;系统优化</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">04:48</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">系统优化神器-一键清理加速</h3>
+                        <p class="video-desc">通过系统精简和内存管理，让老电脑焕发新生，运行速度提升50%以上。</p>
+                        <div class="video-meta"><span>▶ 1.5万次播放</span><span>👍 1023 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">优化</span><span class="tag">清理</span><span class="tag">加速</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#f6d365,#fda085);">
+                        <div class="video-category"><i class="fa-solid fa-palette"></i>&nbsp;设计工具</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">06:20</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">设计剪辑必备-创意工具箱</h3>
+                        <p class="video-desc">从平面设计到视频剪辑，汇集多款口碑优秀的创意工具，让灵感无限释放。</p>
+                        <div class="video-meta"><span>▶ 7250次播放</span><span>👍 489 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">设计</span><span class="tag">剪辑</span><span class="tag">创意</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#5ee7df,#b490ca);">
+                        <div class="video-category"><i class="fa-solid fa-shield-halved"></i>&nbsp;安全防护</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">09:10</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">安全防护指南-杜绝隐私泄露</h3>
+                        <p class="video-desc">交你如何识别恶意软件、加固系统安全，保护个人隐私数据绝不外泄。</p>
+                        <div class="video-meta"><span>▶ 9862次播放</span><span>👍 903 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">安全</span><span class="tag">隐私</span><span class="tag">防护</span></div>
+                    </div>
+                </div>
+                <!-- 视频卡片 6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);">
+                        <div class="video-category"><i class="fa-solid fa-play"></i>&nbsp;影音娱乐</div>
+                        <div class="play-btn"></div>
+                        <div class="video-duration">07:45</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">影音娱乐一站搞定-播放器大全</h3>
+                        <p class="video-desc">从本地播放到在线流媒体，多款播放器深度评测，助你找到最适合的那一款。</p>
+                        <div class="video-meta"><span>▶ 1.1万次播放</span><span>👍 763 点赞</span></div>
+                        <div class="video-tags"><span class="tag-video">影音</span><span class="tag">播放器</span><span class="tag">娱乐</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯模块 ==================== -->
+    <section class="news-section section-padding" id="section-news">
+        <div class="container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>行业动态、版本更新、使用技巧，不容错过的软件圈新鲜事。</p>
+            </div>
+            <div class="divider"></div>
+            <div class="news-grid">
+                <!-- 资讯卡片 1 -->
+                <article class="news-card">
+                    <div class="news-date">2026-03-22</div>
+                    <h3 class="news-title">上海财税网主页全新UI界面升级公告</h3>
+                    <p class="news-excerpt">历时三个月的精心打磨，新版界面采用更加简洁清晰的视觉语言，优化了分类导航与搜索体验，让用户以更少操作找到所需软件。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <!-- 资讯卡片 2 -->
+                <article class="news-card">
+                    <div class="news-date">2026-03-18</div>
+                    <h3 class="news-title">2026年最受欢迎的免费软件排行榜</h3>
+                    <p class="news-excerpt">年度免费软件榜单新鲜出炉，覆盖办公、影音、安全等多个品类，数据基于海量用户真实使用反馈整理，极具参考价值。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <!-- 资讯卡片 3 -->
+                <article class="news-card">
+                    <div class="news-date">2026-03-15</div>
+                    <h3 class="news-title">如何安全下载软件-避坑指南</h3>
+                    <p class="news-excerpt">下载站点五花八门，如何避开捆绑与陷阱？本文总结9条实用经验，帮助用户彻底远离恶意软件困扰。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <!-- 资讯卡片 4 -->
+                <article class="news-card">
+                    <div class="news-date">2026-03-10</div>
+                    <h3 class="news-title">上海财税网主页新增会员积分体系</h3>
+                    <p class="news-excerpt">全新会员积分体系上线，每日签到、参与互动即可赚取积分，兑换软件授权码和精美周边，回馈广大忠实用户。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <!-- 资讯卡片 5 -->
+                <article class="news-card">
+                    <div class="news-date">2026-03-05</div>
+                    <h3 class="news-title">PC端与移动端数据同步正式上线</h3>
+                    <p class="news-excerpt">上海财税网主页已全面支持云端收藏与下载记录同步，PC和移动端无缝衔接，随时随地管理和获取软件。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <!-- 资讯卡片 6 -->
+                <article class="news-card">
+                    <div class="news-date">2026-02-28</div>
+                    <h3 class="news-title">绿色软件使用注意事项详解</h3>
+                    <p class="news-excerpt">绿色版软件虽然免安装，但使用中也有不少细节需要注意，本文为你详解绿色软件的正确打开方式。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题FAQ模块 ==================== -->
+    <section class="faq-section section-padding" id="section-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+                <p>关于上海财税网主页的一切疑惑，这里都有答案。</p>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-card active">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页的软件下载安全吗？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>所有软件上架前均通过云沙箱的动态行为分析检测，确保无恶意代码。</p>
+                            <p>提供官网校验码比对功能，防止官网篡改或下载源被污染。</p>
+                            <p>每款软件都有用户真实下载使用后的评分与评论，舆论监督透明化。</p>
+                            <p>下载后支持本地MD5校验值核对，从源头保住文件完整性。</p>
+                            <p>若发现异常，可一键提交举报，人工复核后48小时内处理下架。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页支持哪些操作系统？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Windows 10/11（含ARM版本）均兼容，部分老版本工具可适配Win7。</p>
+                            <p>macOS 12.0及以上系统全面覆盖，Apple Silicon与Intel双架构。</p>
+                            <p>Android 8.0+设备可下载移动应用，并提供APK纯净包。</p>
+                            <p>iOS用户可通过官方推荐的侧载方案安装工具类应用。</p>
+                            <p>Linux发行版软件正在扩充中，Ubuntu/CentOS均有对应镜像。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页的软件多久更新一次？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>热门软件（如浏览器、播放器）实现24小时内同步官方最新版。</p>
+                            <p>普通工具类软件每周批量更新，确保内核与安全补丁及时。</p>
+                            <p>重大节日如春节、双十一前会有专题大版本集中更新。</p>
+                            <p>用户可在软件详情页点击「催更」按钮，加速特定软件更新优先级。</p>
+                            <p>所有大版本更新会通过站内信及邮件通知历史下载用户。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页的软件有捆绑安装吗？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>审核团队严格杜绝捆绑全家桶，任意被举报安装捆绑即无条件下架。</p>
+                            <p>安装包内不允许包含篡改浏览器主页、注册表劫持等行为。</p>
+                            <p>上传的安装包经过还原比对，确保与官方原始包完全一致。</p>
+                            <p>每个页面显著位置展示「安全检测报告」，安装风险透明可查。</p>
+                            <p>用户安装时如遇异常弹窗，可第一时间通过页面举报入口反馈。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页下载速度慢怎么办？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>手动切换不同下载线路，通常每个资源都提供至少3条备用域名。</p>
+                            <p>非会员用户可免费使用普通CDN节点，高峰期建议错峰下载。</p>
+                            <p>会员可一键切换到「百兆专属通道」，享受满速带宽传输。</p>
+                            <p>部分大文件同时提供城通、蓝奏云等网盘镜像链接。</p>
+                            <p>若以上方案均无法解决，请检查本地ISP是否有特殊限制。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span class="faq-question-text">上海财税网主页是否提供绿色便携版？</span>
+                        <span class="chevron">▾</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>本站约70%的Windows软件提供绿色免安装版，解压后即可使用。</p>
+                            <p>绿色软件不写入系统注册表、不创建开机启动项，残留为零。</p>
+                            <p>Mac版绿色软件以dmg镜像形式提供，同样免安装直接拖入应用程序。</p>
+                            <p>部分依赖运行库的软件，绿色版可能会缺失组件，建议先看说明页。</p>
+                            <p>绿色版更新通常比原版稍微滞后，追求新功能的用户可选用安装版。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言模块 ==================== -->
+    <section class="comment-section section-padding" id="section-comment">
+        <div class="container">
+            <div class="section-header">
+                <h2>用户留言</h2>
+                <p>分享你的使用体验与宝贵建议，让我们一起把上海财税网主页做得更好。</p>
+            </div>
+            <div class="divider"></div>
+            <div class="comment-wrapper">
+                <!-- 左侧表单 -->
+                <div class="comment-form-area">
+                    <div class="comment-form-card">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit"><i class="fa-solid fa-paper-plane"></i>&nbsp;发布留言</button>
+                    </div>
+                </div>
+                <!-- 右侧评论列表 -->
+                <div class="comment-list-area">
+                    <div class="comment-scroll-wrap" id="commentList">
+                        <!-- JS动态生成50条评论 -->
+                    </div>
+                    <div class="comment-more">
+                        <span>向下滑动查看更多留言</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 上海财税网主页 - 全力打造安全高效的软件分享平台。</p>
+            <p>本站内容部分来源于网络，仅供学习交流，请于下载后24小时内删除。侵权请联系我们删除。</p>
+        </div>
+    </footer>
+    <!-- ==================== 结构化数据 JSON-LD ==================== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "FAQPage",
+                "mainEntity": [{
+                    "@type": "Question",
+                    "name": "上海财税网主页的软件下载安全吗？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "所有软件上架前均通过云沙箱的动态行为分析检测，确保无恶意代码。提供官网校验码比对功能，每款软件都有用户真实下载使用后的评分与评论，支持本地MD5校验值核对，若发现异常可一键提交举报，48小时内处理下架。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "上海财税网主页支持哪些操作系统？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Windows 10/11（含ARM版本）均兼容，部分老版本工具可适配Win7。macOS 12.0及以上系统全面覆盖，Apple Silicon与Intel双架构。Android 8.0+设备可下载移动应用，并提供APK纯净包。iOS用户可通过官方推荐的侧载方案安装工具类应用。Linux发行版软件正在扩充中。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "上海财税网主页的软件多久更新一次？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "热门软件实现24小时内同步官方最新版。普通工具类软件每周批量更新。重大节日有专题大版本集中更新。用户可在软件详情页点击「催更」按钮。所有大版本更新会通过站内信及邮件通知历史下载用户。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "上海财税网主页的软件有捆绑安装吗？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "审核团队严格杜绝捆绑全家桶，任意被举报安装捆绑即无条件下架。安装包内不允许包含篡改浏览器主页、注册表劫持等行为。上传安装包经过还原比对与官方原始包完全一致。每个页面显著位置展示「安全检测报告」，用户遇异常弹窗可即时反馈。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "上海财税网主页下载速度慢怎么办？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "手动切换不同下载线路，每个资源通常提供至少3条备用域名。非会员用户可免费使用普通CDN节点，高峰期建议错峰下载。会员可一键切换到「百兆专属通道」。部分大文件同时提供网盘镜像链接。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "上海财税网主页是否提供绿色便携版？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "本站约70%的Windows软件提供绿色免安装版，解压后即可使用。绿色软件不写入系统注册表、不创建开机启动项。Mac版绿色软件以dmg镜像形式提供。部分依赖运行库的软件绿色版可能会缺失组件。"
+                    }
+                }]
+            }, {
+                "@type": "VideoObject",
+                "name": "上海财税网主页2026年重磅新功能介绍",
+                "description": "全面解析上海财税网主页新版本UI交互、下载引擎升级与会员体系。",
+                "thumbnailUrl": "https://laosiji.soft.cn/thumb/new-feature.jpg",
+                "uploadDate": "2026-03-10",
+                "duration": "PT5M32S",
+                "interactionStatistic": {
+                    "@type": "InteractionCounter",
+                    "interactionType": { "@type": "WatchAction" },
+                    "userInteractionCount": 12000
+                }
+            }, {
+                "@type": "Article",
+                "headline": "上海财税网主页全新UI界面升级公告",
+                "datePublished": "2026-03-22",
+                "author": { "@type": "Organization", "name": "上海财税网主页" },
+                "publisher": { "@type": "Organization", "name": "上海财税网主页" }
+            }]
+        }
+    </script>
+    <!-- ==================== 自定义JavaScript ==================== -->
+    <script>
+        // ===== 导航栏滚动效果 =====
+        const nav = document.getElementById('siteNav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 50);
+            // 阅读进度条
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (scrollTop / docHeight) * 100;
+            document.getElementById('readingProgress').style.width = progress + '%';
+        });
+        // ===== 移动端导航菜单 =====
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+        // ===== FAQ 手风琴交互 =====
+        const faqCards = document.querySelectorAll('.faq-card');
+        faqCards.forEach((card, index) => {
+            const question = card.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                if (card.classList.contains('active')) {
+                    card.classList.remove('active');
+                    return;
+                }
+                faqCards.forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+            });
+        });
+        // ===== 粒子背景 =====
+        (function() {
+            const canvas = document.getElementById('particles-canvas');
+            const ctx = canvas.getContext('2d');
+            let w = canvas.width = window.innerWidth;
+            let h = canvas.height = window.innerHeight;
+            const particles = [];
+            const count = Math.min(80, Math.floor(w * h / 20000));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * w,
+                    y: Math.random() * h,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    r: Math.random() * 2 + 0.5,
+                    o: Math.random() * 0.5 + 0.2,
+                    hue: Math.random() < 0.7 ? '108,92,231' : '255,107,107'
+                });
+            }
+            function draw() {
+                ctx.clearRect(0, 0, w, h);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > w) p.vx *= -1;
+                    if (p.y < 0 || p.y > h) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${p.hue},${p.o})`;
+                    ctx.fill();
+                });
+                requestAnimationFrame(draw);
+            }
+            draw();
+            window.addEventListener('resize', () => {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            });
+        })();
+        // ===== 动态生成评论 =====
+        (function() {
+            const commentList = document.getElementById('commentList');
+            if (!commentList) return;
+            const nicknames = [
+                '数码冲浪人', '吃瓜阿柴', '小苹果', '技术宅阿福', '林间鹿', '软软测评', '北极星',
+                '清风徐来', '柚子茶', '科技狂人', '沐辰', '小橙子', '浮生若梦', '程序猿小明',
+                '艾米', '夏日冰柠', '麦田守望者', '沧海', '晴子', '乔安', '莉莉安', '山风',
+                '月下独酌', '阿良', '小七', '十七', '半盏流年', '马卡龙', '芝麻', '阿星',
+                '墨白', '雨落', '长安', '小西', '大熊', '木子', '阿杰', '清风', '小喵',
+                '一只鱼', '奔跑的蜗牛', '晚风', '青柠', '星空下的猫', '初代R1', '低调玩家',
+                '数码小小白', '老K在浦东', '午後の猫', '酒馆里的猫'
+            ];
+            const tagsPool = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            const commentTpl = [
+                '最近从别的站转过来，发现这里的软件更新速度真的很顶，赞一个！',
+                '下载了好几个版本对比了一下，这个站确实干净，没捆绑，体验很好。',
+                '希望多上架一些Linux的工具，现在找起来太不方便了。',
+                '客服回复很及时，帮我远程解决了一个大问题，感谢！',
+                '用了几天，确实比之前用的站靠谱，速度快、资源全。',
+                '界面设计很棒，看着很舒服，比同类网站高出一个档次。',
+                '下载了一款剪辑软件，居然带教程链接，新手友好极了。',
+                '建议增加一个求档专区，有些冷门软件翻半天也找不到。',
+                '软件安全检测报告这个功能很用心，看着就放心。',
+                'PC端的下载功能特别好，安卓平板也能无缝衔接，好评。',
+                '同款软件在别的站下载卡成狗，你们这边满速，厉害！',
+                '真的不懂为什么我之前没发现这个宝藏资源站。',
+                '评论区求一个老版本驱动，新版本用着不太稳定。',
+                '希望VIP价格能有些优惠，学生党有点伤不起。',
+                '网站响应速度很快，服务器肯定花了不少钱吧。',
+                '从贴吧推荐过来的，确实不是托，资源真的丰富。',
+                '更新日志写得清楚，每次更新内容一目了然，好评。',
+                '软件详情页的截图多来几张就完美了。',
+                '希望增加一个「装机必备」套餐，一次下载常用软件。',
+                '用了两周了，没发现任何捆绑，强烈推荐大家用。',
+                '经常逛的软件站之一，每天来签到已经成习惯了。',
+                '建议对老软件增加「兼容性标签」，方便老电脑用户。',
+                '下载安装包时速度波动较大，高峰期再优化一下吧。',
+                '很多软件都有备用链接，这波真的很贴心。',
+                '这里的加速器软件很全，用了很多都很稳定。',
+                '翻译软件的下载量很大，希望出个合集专题。',
+                '反馈一个Bug：手机端登录状态有时会失效，麻烦处理下。',
+                '之前提的建议真的被采纳了，很有成就感！',
+                '软件库的封面图都很好看，看得出团队很用心。',
+                '有些软件版本比较老，希望能增加「尝鲜版」专区。',
+                '资源多+无捆绑+速度快，这就是我选择老司机的原因。',
+                '用了半年的老用户了，真心希望你们越办越好。',
+                '看视频教程学会了很多实用技巧，感谢团队制作！',
+                '下了一款PDF工具，超级好用，来评论区夸一下。',
+                '希望网站能增加夜间模式，保护一下我们的眼睛。',
+                '一直在这里下载软件，从来没失望过，点赞！',
+                '对比了好几个资源站，真的只有这里做的最用心。',
+                '没会员下载速度也不慢，支持一下良心的平台。',
+                '希望多聊聊开发团队的故事，感觉幕后也很精彩。',
+                '从wp系统就开始追老司机了，一路见证成长。',
+                '刚才下载的压缩软件非常好用，解压速度超快。',
+                '有些软件的详细介绍太短了，多写点使用感受更好。',
+                '会员体系不贵，顺手开了一个，算是支持优质平台。',
+                '下载之前先看检测报告的习惯算是养成了。',
+                '隔壁宿舍都在用上海财税网主页，确实出名了。',
+                '希望增加一个「应用卸载」工具合集，方便清理残留。'
+            ];
+            // 生成50条评论
+            const generatedComments = [];
+            const startTime = new Date('2026-03-25T15:00:00').getTime();
+            const msPerDay = 86400000;
+            for (let i = 0; i < 50; i++) {
+                const ts = startTime - Math.floor(Math.random() * 30 * msPerDay);
+                const dt = new Date(ts);
+                const timeStr = dt.getFullYear() + '-' +
+                    String(dt.getMonth() + 1).padStart(2, '0') + '-' +
+                    String(dt.getDate()).padStart(2, '0') + ' ' +
+                    String(dt.getHours()).padStart(2, '0') + ':' +
+                    String(dt.getMinutes()).padStart(2, '0');
+                const tag1 = tagsPool[Math.floor(Math.random() * tagsPool.length)];
+                const tag2 = tagsPool[Math.floor(Math.random() * tagsPool.length)];
+                const uniqueTagSet = new Set([tag1, tag2]);
+                const tags = Array.from(uniqueTagSet).slice(0, 2).map(t => `<span class="comment-tag"><i class="fa-solid fa-hashtag"></i>${t}</span>`).join('') ||
+                    `<span class="comment-tag"><i class="fa-solid fa-hashtag"></i>热议</span>`;
+                const nickname = nicknames[i % nicknames.length] + (i >= nicknames.length ? Math.floor(Math.random() * 90 + 10) :
+                    '');
+                const content = commentTpl[Math.floor(Math.random() * commentTpl.length)] +
+                    (Math.random() > 0.5 ? '（补充一句：' + commentTpl[Math.floor(Math.random() * commentTpl.length)].slice(0,
+                        20) + '）' : '');
+                const avatarColor = ['#6C5CE7', '#FF6B6B', '#4ECDC4', '#45B7D1', '#FFA07A', '#98D8C8', '#F7DC6F', '#BB8FCE'][
+                    Math.floor(Math.random() * 8)
+                ];
+                const avatarChar = nickname.charAt(0).toUpperCase();
+                const card = `
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="comment-avatar" style="background:${avatarColor};">${avatarChar}</div>
+                            <span class="comment-nickname">${nickname}</span>
+                            <span class="comment-time">${timeStr}</span>
+                        </div>
+                        <div class="comment-tag-row">${tags}</div>
+                        <div class="comment-content">${content}</div>
+                        <div class="comment-footer">
+                            <span class="comment-reply-btn"><i class="fa-solid fa-reply"></i>&nbsp;回复</span>
+                            <div class="comment-actions">
+                                <span><i class="fa-solid fa-thumbs-up"></i>&nbsp;${Math.floor(Math.random()*999)}</span>
+                                <span><i class="fa-solid fa-comment-dots"></i>&nbsp;${Math.floor(Math.random()*50)}</span>
+                            </div>
+                        </div>
+                    </div>`;
+                generatedComments.push({ time: ts, html: card });
+            }
+            // 按时间降序排序
+            generatedComments.sort((a, b) => b.time - a.time);
+            commentList.innerHTML = generatedComments.map(c => c.html).join('');
+        })();
+        // ===== Font Awesome 图标字体加载 =====
+        const linkEl = document.createElement('link');
+        linkEl.rel = 'stylesheet';
+        linkEl.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css';
+        document.head.appendChild(linkEl);
+    </script>
+</body>
+</html>
